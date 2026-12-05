@@ -94,7 +94,7 @@ Backend em Spring Boot e PostgreSQL, com autenticação JWT, arquivos no AWS S3,
 
 <div align="center">
   <img src="github-stats.svg" width="405" alt="Estatísticas do GitHub" />
-  <img src="language-stats.svg?v=88e374d959af5d2056570afe3b06668647260ef8" width="500" alt="Linguagens por código dos repositórios" />
+  <img src="language-stats.svg?v=f5f79190a3c75114f613a420d47f91f93a4c5c30" width="500" alt="Linguagens por código dos repositórios" />
 </div>
 
 <p align="center"><sub>As linguagens consideram repositórios próprios, colaborativos e com contribuições de commit.</sub></p>
